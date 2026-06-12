@@ -1,0 +1,15 @@
+name: guideddecoding_torch
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pillow
+  - matplotlib
+  - pip:
+      - torch
+      - torchvision
+      - gdown
